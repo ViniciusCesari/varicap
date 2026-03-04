@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Varicap - Mencapai Tekanan Darah Normal. Solusi inovatif terhadap gejala tekanan darah tinggi.">
+    <title>Varicap | Mencapai Tekanan Darah Normal</title>
+    
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "vqlzx6jxcx");
+    </script>
+
+    <style>
+        :root {
+            --primary-color: #a42125; 
+            --secondary-color: #7ab8c6; 
+            --accent-color: #1a5c65; 
+            --text-dark: #2c3e50;
+            --bg-light: #eef7f9;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        /* Botão CTA Pulsante */
+        .btn-cta {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 18px 45px;
+            font-size: 1.3rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 800;
+            text-transform: uppercase;
+            box-shadow: 0 4px 15px rgba(164, 33, 37, 0.4);
+            transition: transform 0.3s, background 0.3s;
+            border: 2px solid var(--white);
+            animation: pulse 2s infinite;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        .btn-cta:hover {
+            transform: scale(1.05);
+            background: #8a1c1f;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(164, 33, 37, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(164, 33, 37, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(164, 33, 37, 0); }
+        }
+
+        /* Bloco de Preço Novo (Baseado na Imagem) */
+        .price-box-new {
+            background-color: #ffcccc; /* Fundo rosa claro */
+            border-radius: 12px;
+            padding: 20px 30px;
+            text-align: center;
+            margin: 20px auto;
+            max-width: 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border: 1px solid #ffb3b3;
+        }
+
+        .old-price {
+            color: #d9534f;
+            text-decoration: line-through;
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+
+        .current-price {
+            color: #c9302c;
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1;
+        }
+
+        .current-price small {
+            font-size: 1.2rem;
+            font-weight: normal;
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav a { text-decoration: none; color: var(--text-dark); font-weight: 600; transition: color 0.3s; }
+        nav a:hover { color: var(--primary-color); }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #fdfbfb 0%, var(--bg-light) 100%);
+            padding: 140px 0 60px 0;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 2.8rem; margin-bottom: 15px; color: var(--primary-color); line-height: 1.2; text-transform: uppercase; }
+        .hero p { font-size: 1.2rem; max-width: 700px; margin: auto; color: #555; }
+        
+        .product-hero-img {
+            max-width: 100%;
+            height: auto;
+            max-height: 450px;
+            margin: 30px 0;
+            filter: drop-shadow(0 15px 30px rgba(0,0,0,0.15));
+            border-radius: 10px;
+        }
+
+        .hero-list {
+            text-align: left;
+            max-width: 600px;
+            margin: 20px auto;
+            background: var(--white);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .hero-list li {
+            list-style: none;
+            margin-bottom: 15px;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--text-dark);
+            text-transform: uppercase;
+        }
+        .hero-list li::before {
+            content: '+';
+            color: var(--white);
+            background-color: #f37021; 
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 1.2rem;
+        }
+
+        /* Seções Gerais */
+        section { padding: 80px 0; }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: var(--text-dark);
+            position: relative;
+            padding-bottom: 15px;
+            text-transform: uppercase;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--primary-color);
+        }
+
+        /* Pembunuh Senyap (Silent Killer) */
+        .silent-killer {
+            background: var(--white);
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+        }
+        .quote-box {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .quote-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .quote-text h2 {
+            font-size: 2.5rem;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+        .quote-text h2 span {
+            color: var(--primary-color);
+        }
+        .quote-text p {
+            font-size: 1.2rem;
+            color: #555;
+            font-style: italic;
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 15px;
+        }
+
+        /* Sintomas */
+        .symptoms { background: var(--accent-color); color: var(--white); }
+        .symptoms .section-title { color: #e9c46a; }
+        .symptoms .section-title::after { background: #e9c46a; }
+        .symptoms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        .symptom-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px 15px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s;
+        }
+        .symptom-item:hover { transform: translateY(-5px); background: rgba(255, 255, 255, 0.15); }
+        .symptom-item h4 { font-size: 1.1rem; text-transform: uppercase; margin-top: 10px; letter-spacing: 1px; }
+        .symptom-icon { font-size: 2.5rem; display: block; margin-bottom: 10px; }
+
+        /* Kesan-Kesan (Benefícios) */
+        .kesan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .kesan-card {
+            background: #99ced6; 
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            color: var(--text-dark);
+        }
+        .kesan-card h3 {
+            color: var(--primary-color);
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        .kesan-card p {
+            font-size: 1.1rem;
+            color: var(--white);
+            font-weight: 500;
+        }
+
+        /* Penyelesaian (Soluções Inovadoras) */
+        .penyelesaian { background: var(--bg-light); }
+        .solusi-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .solusi-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            background: var(--white);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+        .solusi-number {
+            background: #d6891e;
+            color: var(--white);
+            font-size: 1.8rem;
+            font-weight: bold;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+        .solusi-text { font-size: 1.1rem; font-weight: 600; color: var(--text-dark); }
+
+        /* Cara Guna */
+        .cara-guna-box {
+            background: var(--white);
+            max-width: 700px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border-top: 5px solid var(--primary-color);
+        }
+        .cara-guna-box ul {
+            list-style: none;
+        }
+        .cara-guna-box li {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+        .cara-guna-box li::before {
+            content: '-';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.5rem;
+            top: -4px;
+        }
+
+        /* Footer & Comprar */
+        #comprar { background: var(--accent-color); color: var(--white); }
+        footer {
+            background: #111;
+            color: #ccc;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; }
+            .solusi-grid { grid-template-columns: 1fr; }
+            .quote-box { flex-direction: column; text-align: center; }
+            .quote-text p { border-left: none; border-top: 4px solid var(--secondary-color); padding-left: 0; padding-top: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">VARICAP</div>
+            <nav>
+                <ul>
+                    <li><a href="#simptom">Simptom</a></li>
+                    <li><a href="#kesan">Kesan-Kesan</a></li>
+                    <li><a href="#penyelesaian">Penyelesaian</a></li>
+                    <li><a href="#caraguna">Cara Guna</a></li>
+                    <li><a href="https://1e4n0.doctordominion.com/l" style="color: var(--primary-color); font-weight: bold;">PESAN SEKARANG</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container" style="flex-direction: column;">
+            <h1>MENCAPAI TEKANAN DARAH NORMAL</h1>
+            <p style="font-weight: bold; margin-bottom: 20px;">TRADITIONAL MEDICINE</p>
+            
+            <img src="varicap.png" alt="Varicap Traditional Medicine" class="product-hero-img">
+
+            <ul class="hero-list">
+                <li>TEKANAN DARAH STABIL</li>
+                <li>KEMBALIKAN KEANJALAN SALUR DARAH</li>
+                <li>SELAMAT UNTUK SEMUA PERINGKAT UMUR</li>
+            </ul>
+
+            <div class="price-box-new">
+                <div class="old-price">298 MYR</div>
+                <div class="current-price">149 MYR<small>/produk</small></div>
+            </div>
+
+            <br>
+            <a href="https://1e4n0.doctordominion.com/l" class="btn-cta">PESAN SEKARANG</a>
+        </div>
+    </section>
+
+    <section class="silent-killer">
+        <div class="container">
+            <div class="quote-box">
+                <div class="quote-text">
+                    <h2>Tekanan darah tinggi<br><span>adalah pembunuh senyap</span></h2>
+                    <br>
+                    <p>"Penyakit ini berkembang secara senyap dan tanda-tandanya sukar dikesan. Kebanyakan orang hanya mengetahui simptom pada tahap kritikal. Setiap tahun, berjuta-juta kes kematian di seluruh dunia akibat hipertensi."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="simptom" class="symptoms">
+        <div class="container" style="flex-direction: column;">
+            <h2 class="section-title" style="color: #e9c46a;">Adakah anda mempunyai simptom berikut?</h2>
+            
+            <div class="symptoms-grid">
+                <div class="symptom-item">
+                    <span class="symptom-icon">🩸</span>
+                    <h4>HIDUNG BERDARAH</h4>
+                </div>
+                <div class="symptom-item">
+                    <span class="symptom-icon">🤕</span>
+                    <h4>SAKIT KEPALA</h4>
+                </div>
+                <div class="symptom-item">
+                    <span class="symptom-icon">🦶</span>
+                    <h4>KEBAS KAKI</h4>
+                </div>
+                <div class="symptom-item">
+                    <span class="symptom-icon">💫</span>
+                    <h4>PENING</h4>
+                </div>
+                <div class="symptom-item">
+                    <span class="symptom-icon">❤️‍🩹</span>
+                    <h4>SERANGAN JANTUNG</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kesan">
+        <div class="container" style="flex-direction: column;">
+            <h2 class="section-title">KESAN - KESAN</h2>
+            <div class="kesan-grid">
+                <div class="kesan-card">
+                    <h3>TEKANAN DARAH</h3>
+                    <p>Menyokong penurunan tekanan darah, mengekalkan tekanan darah normal.</p>
+                </div>
+                <div class="kesan-card">
+                    <h3>SALURAN DARAH</h3>
+                    <p>Mengurangkan risiko pembekuan darah dalam saluran darah.</p>
+                </div>
+                <div class="kesan-card">
+                    <h3>PENCEGAHAN</h3>
+                    <p>Mengelakkan komplikasi berbahaya seperti strok, pendarahan otak, dan kegagalan jantung...</p>
+                </div>
+                <div class="kesan-card">
+                    <h3>PEMULIHAN</h3>
+                    <p>Pesakit pulih daripada strok.</p>
+                </div>
+                <div class="kesan-card">
+                    <h3>SOKONGAN</h3>
+                    <p>Menyokong pemulihan infarksi miokardium, suplemen neurologi, meningkatkan daya ingatan</p>
+                </div>
+                <div class="kesan-card">
+                    <h3>KOLESTEROL</h3>
+                    <p>Membantu menurunkan kolesterol darah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="penyelesaian" class="penyelesaian">
+        <div class="container" style="flex-direction: column;">
+            <h2 class="section-title">PENYELESAIAN INOVATIF VARICAP</h2>
+            <p style="text-align: center; font-weight: bold; color: #d6891e; margin-bottom: 40px; font-size: 1.2rem;">SOLUSI TERHADAP GEJALA TEKANAN DARAH TINGGI</p>
+            
+            <div class="solusi-grid">
+                <div class="solusi-item">
+                    <div class="solusi-number">1</div>
+                    <div class="solusi-text">100% bahan semulajadi dari tumbuhan dan tiada kesan sampingan.</div>
+                </div>
+                <div class="solusi-item">
+                    <div class="solusi-number">2</div>
+                    <div class="solusi-text">Kesan yang cepat dan melaraskan tekanan darah selepas 1 bulan penggunaan.</div>
+                </div>
+                <div class="solusi-item">
+                    <div class="solusi-number">3</div>
+                    <div class="solusi-text">Melegakan gejala sakit kepala, pening akibat gangguan vestibular bersama dengan hipertensi.</div>
+                </div>
+                <div class="solusi-item">
+                    <div class="solusi-number">4</div>
+                    <div class="solusi-text">Kesan berpanjangan tanpa ketagihan. Selepas menghentikan penggunaan produk, keberkesanannya berterusan.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="caraguna" style="background: var(--bg-light);">
+        <div class="container" style="flex-direction: column;">
+            <h2 class="section-title">CARA MENGGUNAKAN VARICAP</h2>
+            
+            <div class="cara-guna-box">
+                <ul>
+                    <li>Ambil 2 kapsul selepas makan.</li>
+                    <li>Untuk hasil terbaik, gunakan dalam masa 3 bulan.</li>
+                    <li>Arahan terperinci untuk digunakan terdapat di dalam bungkusan.</li>
+                    <li>Minum kapsul selepas makan</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="comprar">
+        <div class="container" style="justify-content: center;">
+            <div style="background: var(--white); color: var(--text-dark); padding: 40px; border-radius: 20px; max-width: 600px; width: 100%; text-align: center; box-shadow: 0 15px 35px rgba(0,0,0,0.4);">
+                <h2 style="color: var(--primary-color); margin-bottom: 10px; font-size: 2.2rem; text-transform: uppercase;">Varicap</h2>
+                <p style="font-weight: bold; color: #555;">Stok Terhad!</p>
+                
+                <div style="margin: 25px 0; text-align: left; padding: 20px; background: #f9f9f9; border-radius: 10px; border-left: 5px solid var(--primary-color);">
+                    <p style="margin-bottom: 10px;">✅ <strong>100% Bahan Semulajadi</strong></p>
+                    <p style="margin-bottom: 10px;">✅ <strong>Mengekalkan tekanan darah normal</strong></p>
+                    <p>✅ <strong>Tiada kesan sampingan</strong></p>
+                </div>
+
+                <div class="price-box-new">
+                    <div class="old-price">298 MYR</div>
+                    <div class="current-price">149 MYR<small>/produk</small></div>
+                </div>
+
+                <a href="https://1e4n0.doctordominion.com/l" class="btn-cta" style="width: 100%; display: block; box-sizing: border-box;">PESAN SEKARANG</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="flex-direction: column;">
+            <p>&copy; 2026 Varicap. Hak Cipta Terpelihara.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
